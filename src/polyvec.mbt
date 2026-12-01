@@ -51,9 +51,10 @@
 ///
 /// * `vec` : Array containing k polynomials, where each polynomial represents a
 ///   vector component in the lattice-based operations.
+#derive(Debug)
 pub struct Polyveck {
   vec : Array[Poly]
-} derive(Debug)
+}
 
 ///|
 /// Creates a deep copy of the polynomial vector.
@@ -105,9 +106,10 @@ pub impl Default for Polyveck with fn default() -> Polyveck {
 /// determined by the current parameter set. This structure is used throughout
 /// the algorithm for operations like matrix expansion, pointwise
 /// multiplication, and various polynomial transformations in the NTT domain.
+#derive(Debug)
 pub struct Polyvecl {
   vec : Array[Poly]
-} derive(Debug)
+}
 
 ///|
 /// Creates a deep copy of the polynomial vector.

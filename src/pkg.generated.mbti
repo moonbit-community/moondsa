@@ -128,10 +128,11 @@ pub fn DilithiumContext::get_random(Self) -> @random.Rand
 pub fn DilithiumContext::set_level(Self, SecurityLevel) -> Unit
 pub fn DilithiumContext::set_random(Self, @random.Rand) -> Unit
 
+#derive(@debug.Debug)
 pub struct KeccakState {
   s : FixedArray[UInt64]
   mut pos : UInt32
-} derive(@debug.Debug)
+}
 pub fn KeccakState::default() -> Self
 pub fn KeccakState::init(Self) -> Unit
 pub fn KeccakState::to_repr(Self) -> @debug.Repr
@@ -157,9 +158,10 @@ pub struct ParameterSet {
   features : Map[String, String]
 }
 
+#derive(@debug.Debug)
 pub struct Poly {
   coeffs : Array[Int32]
-} derive(@debug.Debug)
+}
 pub fn Poly::add(Self, Self) -> Unit
 pub fn Poly::caddq(Self) -> Unit
 pub fn Poly::challenge(Self, Array[Byte]) -> Unit
@@ -191,9 +193,10 @@ pub fn Poly::unpack_t1(Self, Array[Byte]) -> Unit
 pub fn Poly::unpack_z(Self, Array[Byte]) -> Unit
 pub fn Poly::use_hint(Self, Self) -> Unit
 
+#derive(@debug.Debug)
 pub struct Polyveck {
   vec : Array[Poly]
-} derive(@debug.Debug)
+}
 pub fn Polyveck::add(Self, Self) -> Unit
 pub fn Polyveck::caddq(Self) -> Unit
 pub fn Polyveck::chknorm(Self, Int32) -> Byte
@@ -214,9 +217,10 @@ pub fn Polyveck::uniform_eta(Self, Array[Byte], UInt16) -> Unit
 pub fn Polyveck::use_hint(Self, Self) -> Unit
 pub impl Default for Polyveck
 
+#derive(@debug.Debug)
 pub struct Polyvecl {
   vec : Array[Poly]
-} derive(@debug.Debug)
+}
 pub fn Polyvecl::add(Self, Self) -> Unit
 pub fn Polyvecl::chknorm(Self, Int32) -> Byte
 pub fn Polyvecl::copy(Self) -> Self

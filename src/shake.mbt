@@ -86,10 +86,11 @@ const NROUNDS : Int32 = 24
 ///   where each element is a 64-bit word.
 /// * `pos` : Current byte position within the rate block, used to track
 ///   progress during incremental absorption and squeezing operations.
+#derive(Debug)
 pub struct KeccakState {
   s : FixedArray[UInt64] // 25-element flattened state array | 25 元素的展平状态数组
   mut pos : UInt32 // Current position in the rate block | 当前在比特率块中的位置
-} derive(Debug)
+}
 
 ///|
 /// Creates a default instance of `KeccakState` with all state elements
