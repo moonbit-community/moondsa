@@ -58,9 +58,10 @@ const D_SHL : Int32 = 1 << (D - 1)
 /// inspect(p.coeffs[1], content="-17")
 /// ```
 ///
+#derive(Debug)
 pub struct Poly {
   coeffs : Array[Int32] // Coefficient array / 系数数组
-} derive(Debug)
+}
 
 ///|
 /// Default implementation for Poly - creates a polynomial with all zero coefficients.
